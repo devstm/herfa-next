@@ -1,6 +1,6 @@
 import { DeployButton } from "@/components/deploy-button";
 import { EnvVarWarning } from "@/components/env-var-warning";
-import { AuthButton } from "@/components/auth-button";
+import { Thisisauth_button } from "@/components/auth-button";
 import { ThemeSwitcher } from "@/components/theme-switcher";
 import { hasEnvVars } from "@/lib/utils";
 import Link from "next/link";
@@ -26,7 +26,7 @@ export default function ProtectedLayout({
               <EnvVarWarning />
             ) : (
               <Suspense>
-                <AuthButton />
+                <Thisisauth_button`` />
               </Suspense>
             )}
           </div>
